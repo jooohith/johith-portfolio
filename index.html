@@ -10,29 +10,56 @@
 
 <body>
 
-    <h1>Introduction</h1>
+    <header>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#introduction">Introduction</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#website">Favourite Website</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <p>Hello I am Johith. I am an AI and Data Science student.</p>
+    <main>
+        <section id="introduction">
+            <h1>Introduction</h1>
 
-    <img src="ee.jpg" alt="My Profile Picture" width="150">
+            <p>Hello I am Johith. I am an AI and Data Science student.</p>
 
-    <h2>My Hobbies</h2>
-    <ul>
-        <li>Photography</li>
-        <li>Photo Editing</li>
-        <li>Coding</li>
-        <li>Learning about AI</li>
-    </ul>
+            <img src="ee.jpg" alt="My Profile Picture" width="150">
+        </section>
 
-    <h2>My Favourite Website</h2>
-    <a href="https://fmhy.net/">freemediaheckyeah</a>
+        <section id="hobbies">
+            <h2>My Hobbies</h2>
+            <ul>
+                <li>Photography</li>
+                <li>Photo Editing</li>
+                <li>Coding</li>
+                <li>Learning about AI</li>
+            </ul>
+        </section>
 
-    <h2>Contact Me</h2>
-    <form>
-        Name: <input type="text" name="name"><br><br>
-        Email: <input type="email" name="email"><br><br>
-        <input type="submit" value="Send">
-    </form>
+        <section id="website">
+            <h2>My Favourite Website</h2>
+            <a href="https://fmhy.net/">freemediaheckyeah</a>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form>
+                <p>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </p>
+                <p>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <input type="submit" value="Send">
+            </form>
+        </section>
+    </main>
 
     <footer>
         <p>Copyright &copy; 2026 Johith Johnson</p>

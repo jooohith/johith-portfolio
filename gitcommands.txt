@@ -2,5 +2,5 @@ git status (to check untracked files)
 git add .
 git status (again to check files are tracked)
 git commit -m "message"
-git push origin master
+git push origin master 
 git status
