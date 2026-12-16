@@ -49,17 +49,31 @@
 
         <section id="contact">
             <h2>Contact Me</h2>
+
             <form>
                 <p>
                     <label for="name">Name:</label>
                     <input type="text" id="name" name="name" required>
                 </p>
+
                 <p>
                     <label for="email">Email:</label>
                     <input type="email" id="email" name="email" required>
                 </p>
-                <input type="submit" value="Send">
+
+                <p>
+                    <label for="phone">Phone:</label>
+                    <input type="tel" id="phone" name="phone">
+                </p>
+
+                <p>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </p>
+
+                <button type="submit">Send Message</button>
             </form>
+
         </section>
     </main>
 
